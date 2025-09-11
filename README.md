@@ -2,8 +2,8 @@
 
 ## Student Details
 
-- **Full Name:** `<Enter name>`
-- **CCID:** `<Enter ccid>`
+- **Full Name:** `Andrew Adrian Ansah`
+- **CCID:** `<Andrewad>`
 
 ## References and Resources
 
